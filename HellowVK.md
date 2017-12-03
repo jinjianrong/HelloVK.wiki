@@ -1,1 +1,1 @@
-Welcome to the HelloVK wiki!
+Welcome to the HelloVK
